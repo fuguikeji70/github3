@@ -337,9 +337,8 @@ a {
 }
 
 .page .cont-box .app-list .app-item .info-box .app-info .top-info .info {
-    width: calc(100% - 1vw);
-    max-width: calc(100% - 1vw);
-    text-align: center /* 新增：子文字全部居中 */
+    width: calc(100% - 28vw);
+    max-width: calc(100% - 28vw)
 }
 
 .page .cont-box .app-list .app-item .info-box .app-info .top-info .info .name {
@@ -369,15 +368,17 @@ a {
 }
 
 .page .cont-box .app-list .app-item .info-box .app-info .top-info .active {
-    width: 14.5333333333vw;
-    min-width: 14.5333333333vw;
+    width: 28.5333333333vw;
+    min-width: 28.5333333333vw;
     height: 13.6vw;
     overflow: hidden;
     display: flex;
     justify-content: flex-end
 }
 
-
+.page .cont-box .app-list .app-item .info-box .app-info .top-info .active img {
+    width: 100%
+}
 
 .page .cont-box .app-list .app-item .info-box .app-info .label-list {
     width: 100%;
@@ -486,32 +487,7 @@ a {
     font-size: 3.7333333333vw;
     letter-spacing: 0.2666666667vw
 }
-.page .cont-box .app-list .app-item .btn-box2 .btn3 {
-    width: 37.3333333333vw;
-    height: 8vw;
-    background: url("../images/bg23.png") no-repeat;
-    background-size: 100% 115%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: 600;
-    color: #f5e1c7;
-    font-size: 3.7333333333vw;
-    letter-spacing: 0.2666666667vw
-}
-.page .cont-box .app-list .app-item .btn-box2 .btn4 {
-    width: 37.3333333333vw;
-    height: 8vw;
-    background: url("../images/bg24.png") no-repeat;
-    background-size: 100% 115%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-weight: 600;
-    color: #f5e1c7;
-    font-size: 3.7333333333vw;
-    letter-spacing: 0.2666666667vw
-}
+
 
 .page .cont-box .app-list .app-item .btn-box2 .btn img {
     width: 5.3333333333vw;
